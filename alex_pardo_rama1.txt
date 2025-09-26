@@ -1,2 +1,6 @@
 Hola como estas Alex
+<<<<<<< HEAD
 Linea en main
+=======
+Otra linea mas
+>>>>>>> alex_pardo_rama
